@@ -108,6 +108,15 @@ H1, H2, H3 태그를 인식해서 목차가 자동으로 생성되며, 목차를
 
 ## Team
 
+### Android
+
+<table>
+  <tr>
+    <td align="center"><img src="https://github.com/nadajinny.png" width="120" alt="엠버"><br><a href="https://github.com/nadajinny">엠버</a><br>8기</td>
+  </tr>
+</table>
+
+
 ### Frontend
 
 <table>
@@ -116,6 +125,9 @@ H1, H2, H3 태그를 인식해서 목차가 자동으로 생성되며, 목차를
     <td align="center"><img src="https://github.com/Todari.png" width="120" alt="토다리"><br><a href="https://github.com/Todari">토다리</a><br>6기</td>
     <td align="center"><img src="https://github.com/chosim-dvlpr.png" width="120" alt="프룬"><br><a href="https://github.com/chosim-dvlpr">프룬</a><br>6기</td>
     <td align="center"><img src="https://github.com/ShinjungOh.png" width="120" alt="루나"><br><a href="https://github.com/ShinjungOh">루나</a><br>7기</td>
+    <td align="center"><img src="https://github.com/hjkim0905.png" width="120" alt="벤지"><br><a href="https://github.com/hjkim0905">벤지</a><br>8기</td>
+    <td align="center"><img src="https://github.com/JuHyeong424.png" width="120" alt="지오"><br><a href="https://github.com/JuHyeong424">지오</a><br>8기</td>
+    <td align="center"><img src="https://github.com/GamjaIsMine02.png" width="120" alt="피트"><br><a href="https://github.com/GamjaIsMine02">피트</a><br>8기</td>
   </tr>
 </table>
 
@@ -129,5 +141,8 @@ H1, H2, H3 태그를 인식해서 목차가 자동으로 생성되며, 목차를
     <td align="center"><img src="https://github.com/Starlight258.png" width="120" alt="밍트"><br><a href="https://github.com/Starlight258">밍트</a><br>7기</td>
     <td align="center"><img src="https://github.com/2Jin1031.png" width="120" alt="칼리"><br><a href="https://github.com/2Jin1031">칼리</a><br>7기</td>
     <td align="center"><img src="https://github.com/CheChe903.png" width="120" alt="체체"><br><a href="https://github.com/CheChe903">체체</a><br>7기</td>
+    <td align="center"><img src="https://github.com/poketopa.png" width="120" alt="루덴스"><br><a href="https://github.com/poketopa">루덴스</a><br>8기</td>
+    <td align="center"><img src="https://github.com/sun007021.png" width="120" alt="아론"><br><a href="https://github.com/sun007021">아론</a><br>8기</td>
+    <td align="center"><img src="https://github.com/jyt6640.png" width="120" alt="흑곰"><br><a href="https://github.com/jyt6640">흑곰</a><br>8기</td>
   </tr>
 </table>
