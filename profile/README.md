@@ -124,10 +124,7 @@ H1, H2, H3 태그를 인식해서 목차가 자동으로 생성되며, 목차를
     <td align="center"><img src="https://github.com/jinhokim98.png" width="120" alt="쿠키"><br><a href="https://github.com/jinhokim98">쿠키</a><br>6기</td>
     <td align="center"><img src="https://github.com/Todari.png" width="120" alt="토다리"><br><a href="https://github.com/Todari">토다리</a><br>6기</td>
     <td align="center"><img src="https://github.com/chosim-dvlpr.png" width="120" alt="프룬"><br><a href="https://github.com/chosim-dvlpr">프룬</a><br>6기</td>
-    <td align="center"><img src="https://github.com/ShinjungOh.png" width="120" alt="루나"><br><a href="https://github.com/ShinjungOh">루나</a><br>7기</td>
-    <td align="center"><img src="https://github.com/hjkim0905.png" width="120" alt="벤지"><br><a href="https://github.com/hjkim0905">벤지</a><br>8기</td>
-    <td align="center"><img src="https://github.com/JuHyeong424.png" width="120" alt="지오"><br><a href="https://github.com/JuHyeong424">지오</a><br>8기</td>
-    <td align="center"><img src="https://github.com/GamjaIsMine02.png" width="120" alt="피트"><br><a href="https://github.com/GamjaIsMine02">피트</a><br>8기</td>
+    <td align="center"><img src="https://github.com/ShinjungOh.png" width="120" alt="루나"><br><a href="https://github.com/ShinjungOh">루나</a><br>7기</td></td>
   </tr>
 </table>
 
